@@ -1,11 +1,15 @@
 name: Build iOS Widget IPA
+concurrency:
+  group: hyperliquid-ios-build
+  cancel-in-progress: true
+
 on:
   workflow_dispatch:
   push:
     branches: [ main ]
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
       - name: Install XcodeGen
