@@ -86,7 +86,7 @@ private struct Provider: TimelineProvider {
         }
     }
 }
-struct WhaleView: View {
+private struct WhaleView: View {
     @Environment(\.widgetFamily) var family
     let entry: Snapshot
     var body: some View {
